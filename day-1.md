@@ -6,3 +6,8 @@
 - [ ] Convert my first blog post into an actual webpage.
 
 ## Review
+Convert an image or video from dark mode to light mode using [ffmpeg](https://www.ffmpeg.org)
+
+```bash
+ffmpeg -i input.pf4 -v4 "negate,hu=h=180,eq=contrast=1.2:saturation=1.1" output.mp4
+```
